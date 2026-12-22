@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curtis Cornelius Marais | Principal Software Engineer & AI Transformation Leader</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            900: '#14532d',
+                        },
+                        dark: {
+                            900: '#0f172a',
+                            800: '#1e293b',
+                            700: '#334155',
+                            600: '#475569'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- Header / Navigation -->
+    <header class="bg-slate-900 border-b border-slate-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="bg-emerald-600 text-white p-2.5 rounded-lg font-bold text-xl shadow-lg shadow-emerald-900/20">
+                    <i class="fa-solid fa-code-merge"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold tracking-tight text-white">Curtis Cornelius Marais</h1>
+                    <p class="text-xs text-slate-400">Principal Software Engineer • Head of Technology • AI Systems Architect</p>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center space-x-3">
+                <a href="mailto:maraiscurtis@gmail.com" class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700 hover:border-emerald-500/50 hover:text-white transition-colors">
+                    <i class="fa-solid fa-envelope mr-2 text-emerald-400"></i>
+                    maraiscurtis@gmail.com
+                </a>
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-emerald-950 text-emerald-400 border border-emerald-800/50">
+                    <span class="w-2 h-2 mr-2 bg-emerald-500 rounded-full animate-pulse"></span>
+                    Cape Town • Global Remote
+                </span>
+            </div>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <div class="bg-slate-900/80 backdrop-blur border-t border-slate-800/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex overflow-x-auto space-x-1 sm:space-x-3 py-2">
+                <button onclick="switchTab('thesis')" class="tab-btn px-3.5 py-2 rounded-md text-sm font-medium transition-all bg-emerald-600 text-white shadow whitespace-nowrap" data-target="thesis">
+                    <i class="fa-solid fa-compass mr-2"></i>1. Executive Thesis
+                </button>
+                <button onclick="switchTab('capabilities')" class="tab-btn px-3.5 py-2 rounded-md text-sm font-medium transition-all text-slate-400 hover:text-white hover:bg-slate-800 whitespace-nowrap" data-target="capabilities">
+                    <i class="fa-solid fa-rocket mr-2"></i>2. Architectural Playbook
+                </button>
+                <button onclick="switchTab('playbook')" class="tab-btn px-3.5 py-2 rounded-md text-sm font-medium transition-all text-slate-400 hover:text-white hover:bg-slate-800 whitespace-nowrap" data-target="playbook">
+                    <i class="fa-solid fa-diagram-project mr-2"></i>3. Delivery Methodology
+                </button>
+                <button onclick="switchTab('resume')" class="tab-btn px-3.5 py-2 rounded-md text-sm font-medium transition-all text-slate-400 hover:text-white hover:bg-slate-800 whitespace-nowrap" data-target="resume">
+                    <i class="fa-solid fa-user-tie mr-2"></i>4. Career History
+                </button>
+                <button onclick="switchTab('skills')" class="tab-btn px-3.5 py-2 rounded-md text-sm font-medium transition-all text-slate-400 hover:text-white hover:bg-slate-800 whitespace-nowrap" data-target="skills">
+                    <i class="fa-solid fa-layer-group mr-2"></i>5. Leadership &amp; Tech Stack
+                </button>
+                <button onclick="switchTab('education')" class="tab-btn px-3.5 py-2 rounded-md text-sm font-medium transition-all text-slate-400 hover:text-white hover:bg-slate-800 whitespace-nowrap" data-target="education">
+                    <i class="fa-solid fa-graduation-cap mr-2"></i>6. Education
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+        <!-- TAB 1: EXECUTIVE THESIS & VALUE PROPOSITION -->
+        <div id="thesis" class="tab-content active space-y-6">
+            <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 shadow-xl space-y-6">
+                <div class="border-b border-slate-800 pb-4">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Executive Profile</span>
+                    <h2 class="text-2xl font-bold text-white mt-1">High-Leverage Systems Architecture &amp; AI-Accelerated Engineering</h2>
+                    <p class="text-sm text-slate-400 mt-1">13+ years leading distributed architectures, scaling engineering teams, and multiplying delivery velocity through Domain-Driven Design and agentic AI workflows.</p>
+                </div>
+
+                <!-- Hero Value Proposition -->
+                <div class="bg-gradient-to-r from-emerald-950/60 to-slate-900 border border-emerald-800/50 rounded-xl p-6">
+                    <h3 class="text-lg font-bold text-white mb-2 flex items-center">
+                        <i class="fa-solid fa-bolt text-emerald-400 mr-2"></i> Why Lean, AI-Augmented Engineering Wins
+                    </h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Modern software organizations are moving away from bloated, headcount-heavy delivery models toward lean, high-ownership technical leadership. Combining over a decade of hands-on enterprise architecture (.NET Core, React/Next.js, distributed cloud systems) with executive leadership experience as a former <strong>Head of Technology</strong> and <strong>Principal Software Engineer</strong>, I design resilient, domain-isolated systems where agentic AI workflows exponentially multiply individual and team output without sacrificing architectural rigor.
+                    </p>
+                </div>
+
+                <!-- Key Impact Pillars -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50">
+                        <div class="text-emerald-400 text-sm font-mono font-bold mb-1">13+ YEARS</div>
+                        <h4 class="text-white font-semibold text-base">Full-Lifecycle Delivery</h4>
+                        <p class="text-xs text-slate-400 mt-1">From greenfield startup platforms to high-volume enterprise telecoms, fintech, and media infrastructure.</p>
+                    </div>
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50">
+                        <div class="text-emerald-400 text-sm font-mono font-bold mb-1">EXECUTIVE + HANDS-ON</div>
+                        <h4 class="text-white font-semibold text-base">Head of Tech &amp; Principal</h4>
+                        <p class="text-xs text-slate-400 mt-1">Proven ability to set company-wide technical vision, mentor Tech Leads, and ship production code daily.</p>
+                    </div>
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50">
+                        <div class="text-emerald-400 text-sm font-mono font-bold mb-1">AI-FIRST VELOCITY</div>
+                        <h4 class="text-white font-semibold text-base">Agentic Engineering</h4>
+                        <p class="text-xs text-slate-400 mt-1">Deploying local/cloud LLM pipelines, automated TDD harnesses, and self-healing operational workflows.</p>
+                    </div>
+                </div>
+
+                <!-- Strategic Industry Perspective -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50 space-y-3">
+                        <h3 class="text-lg font-semibold text-emerald-400 flex items-center">
+                            <i class="fa-solid fa-chart-line mr-2"></i> The Shift in Modern Software Economics
+                        </h3>
+                        <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside">
+                            <li>Organizations are replacing expensive, slow-moving headcount models with high-leverage technical architects.</li>
+                            <li>Cloud infrastructure and AI adoption are accelerating rapidly while expectations for software reliability and speed continue to rise.</li>
+                            <li>Winning engineering teams pair strict architectural boundaries with AI-assisted coding and automated verification.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50 space-y-3">
+                        <h3 class="text-lg font-semibold text-emerald-400 flex items-center">
+                            <i class="fa-solid fa-bullseye mr-2"></i> What I Bring to an Organization
+                        </h3>
+                        <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside">
+                            <li><strong>Zero-to-One &amp; Modernization:</strong> Decomposing legacy monoliths into clean, observable, containerized microservices.</li>
+                            <li><strong>Force Multiplication:</strong> Raising team velocity through clear Domain-Driven Design (DDD) contracts and AI tooling standards.</li>
+                            <li><strong>People-First Leadership:</strong> Mentorship, transparent stakeholder communication, and calm execution under pressure.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 2: ARCHITECTURAL PLAYBOOK & CORE CAPABILITIES -->
+        <div id="capabilities" class="tab-content space-y-6">
+            <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 shadow-xl space-y-8">
+                <div class="border-b border-slate-800 pb-4">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Technical Leadership</span>
+                    <h2 class="text-2xl font-bold text-white mt-1">Core Architectural &amp; AI Transformation Capabilities</h2>
+                    <p class="text-sm text-slate-400 mt-1">How I design systems, eliminate organizational friction, and embed AI into production engineering.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-slate-800/50 rounded-lg p-6 border border-slate-700/50 space-y-3">
+                        <div class="text-emerald-400 text-xl"><i class="fa-solid fa-sitemap"></i></div>
+                        <h3 class="font-bold text-white text-lg">Domain-Driven Design (DDD) &amp; Modeling</h3>
+                        <p class="text-sm text-slate-300">
+                            Systematically analyzing complex business domains to eliminate legacy coupling and align software architecture directly with commercial goals:
+                        </p>
+                        <ul class="text-xs text-slate-300 space-y-1.5 list-disc list-inside pl-2 pt-1">
+                            <li>Establish precise ubiquitous language and conceptual domain models across business verticals.</li>
+                            <li>Define strict Bounded Contexts to decouple services and minimize developer cognitive load.</li>
+                            <li>Separate core differentiating domains from supporting and generic subdomains.</li>
+                            <li>Map bounded contexts cleanly to modular monoliths or containerized microservices.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-6 border border-slate-700/50 space-y-3">
+                        <div class="text-emerald-400 text-xl"><i class="fa-solid fa-cubes"></i></div>
+                        <h3 class="font-bold text-white text-lg">Strategic Domain Isolation &amp; Cloud Architecture</h3>
+                        <p class="text-sm text-slate-300">
+                            Architecting resilient, containerized Docker and cloud-native platforms built for high availability, security, and operational simplicity:
+                        </p>
+                        <ul class="text-xs text-slate-300 space-y-1.5 list-disc list-inside pl-2 pt-1">
+                            <li>Design clean REST and GraphQL API contracts backed by event-driven messaging (RabbitMQ, SNS/SQS).</li>
+                            <li>Implement full-stack observability, audit logging (Audit.NET), and role-based identity security (Entra ID / OAuth).</li>
+                            <li>Enforce SOLID principles, Test-Driven Development (TDD), and automated CI/CD pipelines.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-6 border border-slate-700/50 space-y-3">
+                        <div class="text-emerald-400 text-xl"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3 class="font-bold text-white text-lg">Agentic Workflows &amp; Applied AI Systems</h3>
+                        <p class="text-sm text-slate-300">
+                            Designing and deploying autonomous agentic workflows and local/cloud LLM pipelines to automate operational bottlenecks:
+                        </p>
+                        <ul class="text-xs text-slate-300 space-y-1.5 list-disc list-inside pl-2 pt-1">
+                            <li>Orchestrate multi-step AI task runners for customer onboarding, triage, and infrastructure provisioning.</li>
+                            <li>Integrate local LLM inference (Ollama) and deterministic prompt pipelines into developer and business workflows.</li>
+                            <li>Build guardrailed, auditable AI automations that reduce manual operational toil.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-6 border border-slate-700/50 space-y-3">
+                        <div class="text-emerald-400 text-xl"><i class="fa-solid fa-robot"></i></div>
+                        <h3 class="font-bold text-white text-lg">AI-Accelerated Full-Stack Engineering</h3>
+                        <p class="text-sm text-slate-300">
+                            End-to-end technical execution across backend and frontend stacks, combining senior architectural judgment with AI-assisted velocity:
+                        </p>
+                        <ul class="text-xs text-slate-300 space-y-1.5 list-disc list-inside pl-2 pt-1">
+                            <li>Rapid prototyping and production hardening across C# (.NET Core), PostgreSQL, TypeScript, React, and Next.js.</li>
+                            <li>Automated test generation, refactoring, and strict repository architecture conventions.</li>
+                            <li>Mentoring engineering teams on pragmatic, high-signal AI coding practices.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 3: TRANSFORMATION & DELIVERY METHODOLOGY -->
+        <div id="playbook" class="tab-content space-y-6">
+            <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 shadow-xl space-y-8">
+                <div class="border-b border-slate-800 pb-4">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Execution Blueprint</span>
+                    <h2 class="text-2xl font-bold text-white mt-1">Iterative Platform &amp; AI Transformation Methodology</h2>
+                    <p class="text-sm text-slate-400 mt-1">A structured, four-phase blueprint for modernizing legacy systems, isolating domains, and scaling AI-driven engineering.</p>
+                </div>
+
+                <!-- Iterative Process Banner -->
+                <div class="bg-emerald-950/40 border border-emerald-800/50 rounded-xl p-4 flex items-center space-x-3">
+                    <div class="text-emerald-400 text-xl"><i class="fa-solid fa-rotate"></i></div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        <strong class="text-emerald-300">Iterative Delivery Philosophy:</strong> Every phase operates on short, measurable feedback loops—delivering working production value early while continuously hardening architecture and automation.
+                    </p>
+                </div>
+
+                <!-- PHASE 1–4: FOUNDATION & AUTOMATION -->
+                <div class="space-y-6">
+                    <div class="border-l-4 border-emerald-500 pl-4 py-1">
+                        <h3 class="text-xl font-bold text-white">Stage 1: Architectural Foundation &amp; Core Automation</h3>
+                        <p class="text-xs text-slate-400">Establishing clean domain boundaries, resilient APIs, and automated operational workflows.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Phase 1 -->
+                        <div class="bg-slate-800/50 rounded-xl p-6 border border-slate-700/50 space-y-4">
+                            <div class="flex items-center justify-between border-b border-slate-700 pb-3">
+                                <h4 class="text-base font-bold text-white flex items-center">
+                                    <span class="bg-emerald-600 text-white text-xs px-2.5 py-1 rounded-md mr-3 font-mono">01</span>
+                                    Domain Discovery &amp; Isolation
+                                </h4>
+                                <span class="text-xs text-emerald-400 font-medium">Foundation</span>
+                            </div>
+                            <p class="text-sm text-slate-300">
+                                Map core business capabilities, eliminate tangled dependencies, and establish strict Bounded Contexts with containerized deployment boundaries.
+                            </p>
+                            <div class="bg-slate-900/60 p-3.5 rounded-lg border border-slate-700/50 text-xs text-slate-300">
+                                <strong class="text-emerald-400 block mb-1">Key Deliverable:</strong>
+                                Domain map, decoupled service boundaries, and isolated Docker/cloud runtime environments.
+                            </div>
+                        </div>
+
+                        <!-- Phase 2 -->
+                        <div class="bg-slate-800/50 rounded-xl p-6 border border-slate-700/50 space-y-4">
+                            <div class="flex items-center justify-between border-b border-slate-700 pb-3">
+                                <h4 class="text-base font-bold text-white flex items-center">
+                                    <span class="bg-emerald-600 text-white text-xs px-2.5 py-1 rounded-md mr-3 font-mono">02</span>
+                                    Core Platform &amp; CI/CD Hardening
+                                </h4>
+                                <span class="text-xs text-emerald-400 font-medium">Architecture</span>
+                            </div>
+                            <p class="text-sm text-slate-300">
+                                Build secure, well-tested API layers (.NET Core, PostgreSQL, React/Next.js) with comprehensive automated test suites, audit trails, and zero-downtime CI/CD.
+                            </p>
+                            <div class="bg-slate-900/60 p-3.5 rounded-lg border border-slate-700/50 text-xs text-slate-300">
+                                <strong class="text-emerald-400 block mb-1">Key Deliverable:</strong>
+                                Production-grade core services with TDD coverage, RBAC security, and structured telemetry.
+                            </div>
+                        </div>
+
+                        <!-- Phase 3 -->
+                        <div class="bg-slate-800/50 rounded-xl p-6 border border-slate-700/50 space-y-4">
+                            <div class="flex items-center justify-between border-b border-slate-700 pb-3">
+                                <h4 class="text-base font-bold text-white flex items-center">
+                                    <span class="bg-emerald-600 text-white text-xs px-2.5 py-1 rounded-md mr-3 font-mono">03</span>
+                                    Agentic Workflow Integration
+                                </h4>
+                                <span class="text-xs text-emerald-400 font-medium">Acceleration</span>
+                            </div>
+                            <p class="text-sm text-slate-300">
+                                Embed autonomous agentic pipelines and LLM tooling into daily operations—automating onboarding, health monitoring, and repetitive engineering tasks.
+                            </p>
+                            <div class="bg-slate-900/60 p-3.5 rounded-lg border border-slate-700/50 text-xs text-slate-300">
+                                <strong class="text-emerald-400 block mb-1">Key Deliverable:</strong>
+                                Guardrailed AI task runners that dramatically reduce manual support and operational overhead.
+                            </div>
+                        </div>
+
+                        <!-- Phase 4 -->
+                        <div class="bg-slate-800/50 rounded-xl p-6 border border-slate-700/50 space-y-4">
+                            <div class="flex items-center justify-between border-b border-slate-700 pb-3">
+                                <h4 class="text-base font-bold text-white flex items-center">
+                                    <span class="bg-emerald-600 text-white text-xs px-2.5 py-1 rounded-md mr-3 font-mono">04</span>
+                                    Optimization, FinOps &amp; Playbooks
+                                </h4>
+                                <span class="text-xs text-emerald-400 font-medium">Stabilization</span>
+                            </div>
+                            <p class="text-sm text-slate-300">
+                                Audit cloud compute efficiency, eliminate architectural bottlenecks, and codify engineering runbooks so systems remain maintainable at scale.
+                            </p>
+                            <div class="bg-slate-900/60 p-3.5 rounded-lg border border-slate-700/50 text-xs text-slate-300">
+                                <strong class="text-emerald-400 block mb-1">Key Deliverable:</strong>
+                                Optimized cloud unit economics, architecture decision records (ADRs), and operational runbooks.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STAGE 2: SCALING & ECOSYSTEM MATURITY -->
+                <div class="space-y-6 pt-6 border-t border-slate-800">
+                    <div class="border-l-4 border-emerald-500 pl-4 py-1">
+                        <h3 class="text-xl font-bold text-white">Stage 2: Multi-Agent Ecosystems &amp; Organizational Scale</h3>
+                        <p class="text-xs text-slate-400">Expanding platform capabilities, self-service tooling, and team-wide engineering excellence.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="bg-slate-800/50 rounded-xl p-5 border border-slate-700/50 space-y-2">
+                            <span class="text-emerald-400 font-mono text-xs font-bold">05 • MULTI-AGENT</span>
+                            <h4 class="text-sm font-bold text-white">Collaborative AI Agents</h4>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Evolve single-task automations into coordinated multi-agent workflows for proactive diagnostics, automated PR reviews, and predictive analytics.
+                            </p>
+                        </div>
+
+                        <div class="bg-slate-800/50 rounded-xl p-5 border border-slate-700/50 space-y-2">
+                            <span class="text-emerald-400 font-mono text-xs font-bold">06 • SELF-SERVICE</span>
+                            <h4 class="text-sm font-bold text-white">Partner &amp; Client Portals</h4>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Deliver intuitive self-service interfaces backed by automated provisioning APIs so external partners and internal teams move without friction.
+                            </p>
+                        </div>
+
+                        <div class="bg-slate-800/50 rounded-xl p-5 border border-slate-700/50 space-y-2">
+                            <span class="text-emerald-400 font-mono text-xs font-bold">07 • GOVERNANCE</span>
+                            <h4 class="text-sm font-bold text-white">Security &amp; Compliance</h4>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Continuous vulnerability scanning, strict data governance, and automated policy enforcement across every isolated domain boundary.
+                            </p>
+                        </div>
+
+                        <div class="bg-slate-800/50 rounded-xl p-5 border border-slate-700/50 space-y-2">
+                            <span class="text-emerald-400 font-mono text-xs font-bold">08 • TEAM SCALE</span>
+                            <h4 class="text-sm font-bold text-white">Mentorship &amp; Culture</h4>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Onboard and mentor engineers and Tech Leads into a high-trust, high-ownership engineering culture built on clean architecture.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 4: RESUME & EMPLOYMENT HISTORY -->
+        <div id="resume" class="tab-content space-y-6">
+            <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 shadow-xl">
+                <div class="border-b border-slate-800 pb-4 mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center">
+                    <div>
+                        <h2 class="text-2xl font-bold text-white mt-1">Curtis Cornelius Marais — Complete Employment History</h2>
+                        <p class="text-sm text-slate-400 mt-1">Principal Software Engineer, Head of Technology &amp; People-Centric Technical Leader</p>
+                    </div>
+                    <div class="mt-4 sm:mt-0 text-right">
+                        <span class="text-xs bg-slate-800 text-slate-300 px-3 py-1 rounded-full border border-slate-700">maraiscurtis@gmail.com</span>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3 border-b border-slate-700 pb-2">
+                            <div>
+                                <h3 class="text-lg font-bold text-white">Principal Software Engineer</h3>
+                                <p class="text-emerald-400 text-sm font-medium">Deimos (Jan 2024 – Present)</p>
+                            </div>
+                            <span class="text-xs bg-slate-900 text-slate-300 px-3 py-1 rounded border border-slate-700 mt-2 md:mt-0">Remote / Cape Town</span>
+                        </div>
+                        <ul class="text-sm text-slate-300 space-y-1 list-disc list-inside">
+                            <li>Design, implement, deploy, and document robust, scalable, maintainable, high performing, and operationally excellent software solutions.</li>
+                            <li>Build distributed services containerized in a Docker environment.</li>
+                            <li>Lead decision-making for choosing and implementing new tools, frameworks, and engineering processes.</li>
+                            <li>Direct technical implementation of complex systems and architectures, writing comprehensive automated test suites and clean API interfaces.</li>
+                            <li>Provide mentorship and guide the team on best technology practices and technical development, fostering a culture of engineering excellence.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3 border-b border-slate-700 pb-2">
+                            <div>
+                                <h3 class="text-lg font-bold text-white">Tech Lead</h3>
+                                <p class="text-emerald-400 text-sm font-medium">RSAWEB (Apr 2023 – Dec 2023)</p>
+                            </div>
+                            <span class="text-xs bg-slate-900 text-slate-300 px-3 py-1 rounded border border-slate-700 mt-2 md:mt-0">Hybrid / Cape Town</span>
+                        </div>
+                        <ul class="text-sm text-slate-300 space-y-1 list-disc list-inside">
+                            <li>Spearheaded software development lifecycles, maintaining high engineering standards across core telecommunications systems and applications.</li>
+                            <li>Partnered closely with product, engineering, and management stakeholders to translate operational requirements into scalable technical solutions.</li>
+                            <li>Ensured optimal performance and availability of production systems, balancing feature delivery with architectural stability.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3 border-b border-slate-700 pb-2">
+                            <div>
+                                <h3 class="text-lg font-bold text-white">Head of Technology</h3>
+                                <p class="text-emerald-400 text-sm font-medium">Orderin (Dec 2022 – Mar 2023)</p>
+                            </div>
+                            <span class="text-xs bg-slate-900 text-slate-300 px-3 py-1 rounded border border-slate-700 mt-2 md:mt-0">Remote / Cape Town</span>
+                        </div>
+                        <ul class="text-sm text-slate-300 space-y-1 list-disc list-inside">
+                            <li>Nurtured and grew a truly tech-driven culture through direct and indirect mentoring/training of developers and Tech Leads.</li>
+                            <li>Executed line management of Technology Leads within individual teams and evaluated 3rd-party vendors.</li>
+                            <li>Defined the Technology vision/roadmap of the Engineering team, established architecture for various systems, and owned coding guidelines and scalability.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3 border-b border-slate-700 pb-2">
+                            <div>
+                                <h3 class="text-lg font-bold text-white">Full-Stack Tech Lead</h3>
+                                <p class="text-emerald-400 text-sm font-medium">Orderin (Apr 2021 – Dec 2022)</p>
+                            </div>
+                            <span class="text-xs bg-slate-900 text-slate-300 px-3 py-1 rounded border border-slate-700 mt-2 md:mt-0">South Africa</span>
+                        </div>
+                        <ul class="text-sm text-slate-300 space-y-1 list-disc list-inside">
+                            <li>Oversees engineering teams to deliver product feature roadmaps from design through production support.</li>
+                            <li>Provided technical guidance, high-level architecture, and low-level design as a technical mentor to the SCRUM team.</li>
+                            <li>Championed modular design, reuse, separation of concerns, high cohesion, loose coupling, and high unit test/automation coverage.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3 border-b border-slate-700 pb-2">
+                            <div>
+                                <h3 class="text-lg font-bold text-white">Senior Full-Stack Engineer</h3>
+                                <p class="text-emerald-400 text-sm font-medium">Orderin (Feb 2019 – Apr 2021)</p>
+                            </div>
+                            <span class="text-xs bg-slate-900 text-slate-300 px-3 py-1 rounded border border-slate-700 mt-2 md:mt-0">Cape Town Area</span>
+                        </div>
+                        <ul class="text-sm text-slate-300 space-y-1 list-disc list-inside">
+                            <li>Delivered core product feature roadmap while constantly improving and refactoring Orderin’s system to operate flawlessly.</li>
+                            <li>Conducted regular code reviews, promoted best practices, and mentored developers through active knowledge sharing.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3 border-b border-slate-700 pb-2">
+                            <div>
+                                <h3 class="text-lg font-bold text-white">C# Developer</h3>
+                                <p class="text-emerald-400 text-sm font-medium">Media24 (Dec 2016 – Jan 2019)</p>
+                            </div>
+                            <span class="text-xs bg-slate-900 text-slate-300 px-3 py-1 rounded border border-slate-700 mt-2 md:mt-0">City of Cape Town</span>
+                        </div>
+                        <ul class="text-sm text-slate-300 space-y-1 list-disc list-inside">
+                            <li>Designed and built microservices, backend systems, and frontend integrations with external systems.</li>
+                            <li>Maintained legacy systems, implemented new features, drove proof-of-concept projects for cloud services, and mentored interns.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3 border-b border-slate-700 pb-2">
+                            <div>
+                                <h3 class="text-lg font-bold text-white">C# Developer</h3>
+                                <p class="text-emerald-400 text-sm font-medium">Fontera (Mar 2014 – Nov 2016)</p>
+                            </div>
+                            <span class="text-xs bg-slate-900 text-slate-300 px-3 py-1 rounded border border-slate-700 mt-2 md:mt-0">Cape Town</span>
+                        </div>
+                        <ul class="text-sm text-slate-300 space-y-1 list-disc list-inside">
+                            <li>Developed web applications using ASP.NET MVC, C#, Razor, and JavaScript. Built Windows 8 and WPF applications, plus Java Spring APIs and Mule ESB integrations.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3 border-b border-slate-700 pb-2">
+                            <div>
+                                <h3 class="text-lg font-bold text-white">C# Developer &amp; Intern</h3>
+                                <p class="text-emerald-400 text-sm font-medium">Pixel Project (Feb 2013 – Oct 2013)</p>
+                            </div>
+                            <span class="text-xs bg-slate-900 text-slate-300 px-3 py-1 rounded border border-slate-700 mt-2 md:mt-0">Cape Town</span>
+                        </div>
+                        <ul class="text-sm text-slate-300 space-y-1 list-disc list-inside">
+                            <li>Developed interactive applications using Microsoft Kinect SDK, Unity3D, Windows 8, and Facebook applications (PHP, Facebook SDK).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 5: LEADERSHIP & SKILLS MATRIX -->
+        <div id="skills" class="tab-content space-y-6">
+            <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 shadow-xl">
+                <div class="border-b border-slate-800 pb-4 mb-6">
+                    <h2 class="text-2xl font-bold text-white mt-1">Leadership, Management &amp; Technical Skills Matrix</h2>
+                    <p class="text-sm text-slate-400 mt-1">Comprehensive competencies covering team leadership, people-centric communication, and architecture</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50 space-y-3">
+                        <div class="text-emerald-400 text-lg"><i class="fa-solid fa-users-gear"></i></div>
+                        <h3 class="font-bold text-white">Leadership &amp; Management</h3>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Head of Technology</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Line Management</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Tech Lead Mentorship</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Cross-Functional Coordination</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Vendor Evaluation</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Engineering Culture Building</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50 space-y-3">
+                        <div class="text-emerald-400 text-lg"><i class="fa-solid fa-handshake-angle"></i></div>
+                        <h3 class="font-bold text-white">People-Centric Soft Skills</h3>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Open-Minded Communication</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Non-Judgmental Collaboration</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Perspective-Taking Empathy</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Conflict Resolution</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Intern &amp; Junior Mentorship</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50 space-y-3">
+                        <div class="text-emerald-400 text-lg"><i class="fa-solid fa-code"></i></div>
+                        <h3 class="font-bold text-white">Languages &amp; Core</h3>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">C# (.NET Core)</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Java (Spring)</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">TypeScript / JavaScript</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">SQL (MS SQL, PostgreSQL)</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">PHP</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50 space-y-3">
+                        <div class="text-emerald-400 text-lg"><i class="fa-solid fa-window-maximize"></i></div>
+                        <h3 class="font-bold text-white">Frameworks &amp; Frontend</h3>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">ReactJS / Next.js</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Vue.js</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Entity Framework Core</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">ASP.NET MVC</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Mule ESB</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50 space-y-3">
+                        <div class="text-emerald-400 text-lg"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3 class="font-bold text-white">Architecture &amp; DDD</h3>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Microservices</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Domain Driven Design (DDD)</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">REST / GraphQL APIs</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">RabbitMQ / SNS / SQS</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50 space-y-3">
+                        <div class="text-emerald-400 text-lg"><i class="fa-solid fa-robot"></i></div>
+                        <h3 class="font-bold text-white">Engineering &amp; AI Practices</h3>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">TDD &amp; Automated Testing</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">SOLID Principles</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Docker &amp; DevOps</span>
+                            <span class="px-2.5 py-1 bg-slate-700 text-slate-200 rounded text-xs">Agentic Flow Orchestration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 6: EDUCATION PAGE -->
+        <div id="education" class="tab-content space-y-6">
+            <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 shadow-xl">
+                <div class="border-b border-slate-800 pb-4 mb-6">
+                    <h2 class="text-2xl font-bold text-white mt-1">Education &amp; Professional Qualifications</h2>
+                    <p class="text-sm text-slate-400 mt-1">Academic foundation and formal technical certifications with detailed focus areas</p>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50 flex flex-col md:flex-row justify-between items-start md:items-center">
+                        <div class="space-y-2">
+                            <div class="flex items-center space-x-2">
+                                <span class="bg-emerald-950 text-emerald-400 border border-emerald-800 px-2.5 py-0.5 rounded text-xs font-semibold">Degree</span>
+                                <h3 class="text-lg font-bold text-white">BSc Computer Systems</h3>
+                            </div>
+                            <p class="text-sm text-slate-300">CTI Education Group (London School of Business &amp; Management), Durbanville (2014 – 2015)</p>
+                            <p class="text-xs text-slate-400 font-medium">Focus Areas:</p>
+                            <ul class="text-xs text-slate-300 space-y-1 list-disc list-inside pl-2">
+                                <li>Software Engineering</li>
+                                <li>Interaction Design</li>
+                                <li>Computer Graphics</li>
+                                <li>Knowledge Management</li>
+                                <li>Operations Management</li>
+                                <li>Emerging Technologies</li>
+                                <li>Professional Development</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50 flex flex-col md:flex-row justify-between items-start md:items-center">
+                        <div class="space-y-2">
+                            <div class="flex items-center space-x-2">
+                                <span class="bg-emerald-950 text-emerald-400 border border-emerald-800 px-2.5 py-0.5 rounded text-xs font-semibold">Diploma</span>
+                                <h3 class="text-lg font-bold text-white">BTEC Higher National Diploma in Information Technology</h3>
+                            </div>
+                            <p class="text-sm text-slate-300">CTI Education Group (London School of Business &amp; Management), Durbanville (2013)</p>
+                            <p class="text-xs text-slate-400 font-medium">Focus Areas:</p>
+                            <ul class="text-xs text-slate-300 space-y-1 list-disc list-inside pl-2">
+                                <li>Project Management</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50 flex flex-col md:flex-row justify-between items-start md:items-center">
+                        <div class="space-y-2">
+                            <div class="flex items-center space-x-2">
+                                <span class="bg-emerald-950 text-emerald-400 border border-emerald-800 px-2.5 py-0.5 rounded text-xs font-semibold">Certificate</span>
+                                <h3 class="text-lg font-bold text-white">Certificate in Information Systems (Software Development)</h3>
+                            </div>
+                            <p class="text-sm text-slate-300">CTI Education Group, Durbanville (2012)</p>
+                            <p class="text-xs text-slate-400 font-medium">Focus Areas:</p>
+                            <ul class="text-xs text-slate-300 space-y-1 list-disc list-inside pl-2">
+                                <li>Computer Literacy</li>
+                                <li>Processing &amp; Logic Concepts</li>
+                                <li>Program Design</li>
+                                <li>Software Engineering</li>
+                                <li>Database Design Concepts &amp; Management</li>
+                                <li>SQL</li>
+                                <li>Creating Web Pages, JavaScript, CSS, HTML, Ajax</li>
+                                <li>Basic &amp; Advanced C# Programming</li>
+                                <li>Linux Operating System</li>
+                                <li>Hardware Essentials</li>
+                                <li>Perl &amp; Basic PHP Programming</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-800/50 rounded-lg p-5 border border-slate-700/50 flex flex-col md:flex-row justify-between items-start md:items-center">
+                        <div class="space-y-2">
+                            <div class="flex items-center space-x-2">
+                                <span class="bg-slate-700 text-slate-300 px-2.5 py-0.5 rounded text-xs font-semibold">Secondary</span>
+                                <h3 class="text-lg font-bold text-white">National Senior Certificate</h3>
+                            </div>
+                            <p class="text-sm text-slate-300">Bellville THS, Bellville (2011)</p>
+                            <p class="text-xs text-slate-400 font-medium">Subjects / Focus Areas:</p>
+                            <ul class="text-xs text-slate-300 space-y-1 list-disc list-inside pl-2">
+                                <li>Afrikaans &amp; English</li>
+                                <li>Mathematics Literacy</li>
+                                <li>Life Orientation</li>
+                                <li>Civil Technology</li>
+                                <li>Computer Application Technology</li>
+                                <li>Engineering Graphics &amp; Design</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-800 mt-12 py-6 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>Curtis Cornelius Marais — Principal Software Engineer &amp; AI Systems Architect • Cape Town, South Africa</p>
+            <button onclick="window.print()" class="bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white px-4 py-1.5 rounded-md border border-slate-700 transition-colors flex items-center">
+                <i class="fa-solid fa-print mr-2 text-emerald-400"></i> Print / Export Profile
+            </button>
+        </div>
+    </footer>
+
+    <!-- Tab Switching JavaScript -->
+    <script>
+        function switchTab(targetId) {
+            document.querySelectorAll('.tab-content').forEach(el => {
+                el.classList.remove('active');
+            });
+
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('bg-emerald-600', 'text-white', 'shadow');
+                btn.classList.add('text-slate-400', 'hover:text-white', 'hover:bg-slate-800');
+            });
+
+            const targetContent = document.getElementById(targetId);
+            if (targetContent) {
+                targetContent.classList.add('active');
+            }
+
+            const targetBtn = document.querySelector(`[data-target="${targetId}"]`);
+            if (targetBtn) {
+                targetBtn.classList.remove('text-slate-400', 'hover:text-white', 'hover:bg-slate-800');
+                targetBtn.classList.add('bg-emerald-600', 'text-white', 'shadow');
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
